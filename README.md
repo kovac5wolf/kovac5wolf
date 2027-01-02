@@ -1,6 +1,6 @@
-### Hi — I'm kovac5wolf 👋
+### Hi — I'm Alex Ferreira 👋
 
-Making the web a little faster and a lot simpler — fewer dependencies, fewer surprises. Based in Banjarmasin.
+Making the web a little faster and a lot simpler — fewer dependencies, fewer surprises. Based in Banjarmasin, Indonesia.
 
 <table>
   <tr>
@@ -12,10 +12,10 @@ Making the web a little faster and a lot simpler — fewer dependencies, fewer s
         <li>🛠️ Tinkering with self-hosted software and privacy tools</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/DuckDB-0f766e?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
-        <img src="https://img.shields.io/badge/Parquet-0f766e?style=for-the-badge&logoColor=white" alt="Parquet" />
-        <img src="https://img.shields.io/badge/Arrow-0f766e?style=for-the-badge&logoColor=white" alt="Arrow" />
-        <img src="https://img.shields.io/badge/dbt-0f766e?style=for-the-badge&logoColor=white" alt="dbt" />
+        <img src="https://img.shields.io/badge/DuckDB-dea850?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
+        <img src="https://img.shields.io/badge/Parquet-dea850?style=for-the-badge&logo=apacheparquet&logoColor=white" alt="Parquet" />
+        <img src="https://img.shields.io/badge/Arrow-dea850?style=for-the-badge&logo=apachearrow&logoColor=white" alt="Arrow" />
+        <img src="https://img.shields.io/badge/dbt-dea850?style=for-the-badge&logoColor=white" alt="dbt" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -27,15 +27,15 @@ Making the web a little faster and a lot simpler — fewer dependencies, fewer s
 
 **Currently**
 
-- 🔧 fixing the deploy script everyone fears
-- 📉 shaving 20ms off a query
-- 🎨 tweaking a colour nobody notices
+- 🍜 hunting for the best noodles nearby
+- 🧪 poking at an unfamiliar library
+- 📦 shipping a tiny release
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/kovac5wolf?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/kovac5wolf"><img src="https://img.shields.io/badge/GitHub-@kovac5wolf-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/kovac5wolf"><img src="https://img.shields.io/badge/GitHub-@kovac5wolf-dea850?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for dropping by — everything here is a work in progress.</sub>
